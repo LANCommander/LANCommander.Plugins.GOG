@@ -27,13 +27,18 @@ a mostly blank page at `https://embed.gog.com/on_login_success?...&code=...`. Pa
 back and link the account. Tokens refresh by themselves. If GOG stops accepting them, the account
 is flagged and has to be linked again.
 
-**Library.** Lists the games of one account or all of them. Choose the installer language and the
-archive storage location, select games, and import them. A game that was imported before is
-updated with a new version rather than added again.
+**Library.** Lists the games of one account or all of them, with each one's GOG installer version
+and download size, and filters them by whether they are imported, have an update on GOG, or are
+importing. Select games, choose the installer language and the archive storage location, and import
+them. A game that was imported before is updated with a new version rather than added again; when
+GOG offers a newer installer than the one imported, the game is marked as having an update. The
+installer details are read from GOG a few games at a time and kept for an hour.
 
 **Upload.** Imports an offline installer you have already downloaded, with no linked account
 needed. Upload the setup `.exe` and every `.bin` file that came with it, choose the storage
-location, and import. The game is identified from the installer, so one imported from GOG before
+location, and import. The page reads the installer as soon as it arrives, shows the game, version
+and which `.bin` files it still needs, and only allows the import once they are all there. The
+game is identified from the installer, so one imported from GOG before
 is updated rather than added again. An uploaded installer is kept until its import succeeds, so a
 failed import can be retried; uploads nothing refers to any more are deleted a day later, when the
 server next starts.
