@@ -13,7 +13,7 @@ A plugin for LANCommander servers that has the ability to link GOG accounts and 
 
 ## Installing
 
-On a LANCommander server (2.2.0-alpha.2 or later), open **Settings → Plugins**. Find GOG on the **Browse**
+On a LANCommander server (2.2.0 or later), open **Settings → Plugins**. Find GOG on the **Browse**
 tab and install it, or download the `.nupkg` attached to a
 [release](https://github.com/LANCommander/LANCommander.Plugins.GOG/releases) and upload it on the
 **Installed** tab. The plugin is installed when the server restarts.

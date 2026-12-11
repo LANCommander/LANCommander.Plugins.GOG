@@ -12,8 +12,8 @@ using Microsoft.Extensions.Logging;
 [assembly: LANCommanderPlugin(
     typeof(LANCommander.Plugins.GOG.GogPlugin),
     Id = LANCommander.Plugins.GOG.GogPlugin.PluginId,
-    // IPackageImporter and IStorageLocationProvider arrived in 2.2.0; -0 admits its prereleases
-    MinHostVersion = "2.2.0-0",
+    // Built against 2.2.0, whose API the plugin binds to at runtime; 2.2.0 prereleases changed it
+    MinHostVersion = "2.2.0",
     Hosts = PluginHost.Server)]
 
 namespace LANCommander.Plugins.GOG;
